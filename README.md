@@ -1,49 +1,41 @@
-# SkillBridge
+﻿# SkillBridge - Smart Career & Skill Exchange Platform
 
-## Smart Career & Skill Exchange Platform
+## Live Demo
+https://skillbridge-frontend-iwqg.onrender.com
 
-A Java Full Stack application designed for skill sharing,
-mentorship, career development and professional collaboration.
+## Project Overview
+A Java Full Stack platform connecting learners and mentors through skill exchange and career development.
 
 ## Features
-
 - JWT Authentication
-- Skill Marketplace
+- Skill Management
 - Session Booking
-- Virtual Credit Wallet
-- Real-Time Messaging
-- Career Roadmap
-- Job Application Tracker
+- Real-Time Chat
+- Credit Wallet
 - Resume Builder
+- Career Roadmap
+- Job Tracker
 - Ratings and Reviews
-- Notifications
 - Admin Dashboard
-- Analytics
-- Dark and Light Mode
 
 ## Technology Stack
-
 - Java 21
 - Spring Boot
 - Spring Security
-- Spring Data JPA
 - Hibernate
-- React
+- React.js
 - JavaScript
-- Vite
+- PostgreSQL
 - REST API
 - WebSocket
-- JWT
-- H2 Database
-- PostgreSQL Configuration
 - Maven
 - Docker
+- Render
 
 ## Developer
-
-Yogita Shinde
+**Yogita Shinde**
 
 ## Project Status
-
-Development build completed.
-Production deployment and functional testing pending.
+Successfully deployed on Render.
+Registration and login tested.
+Full production testing in progress.

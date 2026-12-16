@@ -98,6 +98,7 @@ public class SecurityConfig {
             origins.add(frontendUrl.trim());
         }
 
+        origins.add("https://skillbridge-frontend-iwqg.onrender.com");
         config.setAllowedOrigins(origins);
 
         config.setAllowedMethods(List.of(

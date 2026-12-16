@@ -1,0 +1,67 @@
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.rating-stars {
+  display: flex;
+  gap: 6px;
+}
+
+.rating-stars button {
+  background: transparent;
+  color: #f59e0b;
+  padding: 5px;
+}
+
+.review-rating {
+  color: #f59e0b;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.platform-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.notification-card p {
+  margin-top: 7px;
+}
+
+.notification-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #eef2ff;
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 15px;
+}
+
+.admin-stats h2 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+@media(max-width: 900px) {
+  .admin-stats {
+    grid-template-columns: repeat(2,1fr);
+  }
+}

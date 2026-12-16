@@ -68,6 +68,7 @@ public class SecurityConfig {
                 .authenticated()
 
                 .requestMatchers(HttpMethod.GET, "/actuator/health").permitAll()
+                .requestMatchers(HttpMethod.GET, "/").permitAll()
                 .anyRequest().authenticated()
             )
             .addFilterBefore(

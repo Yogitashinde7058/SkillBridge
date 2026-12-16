@@ -41,7 +41,7 @@ mentorship, career development and professional collaboration.
 
 ## Developer
 
-Abhishek Somase
+Yogita Shinde
 
 ## Project Status
 
